@@ -717,6 +717,15 @@
       }
       .cursor { animation: none; }
     }
+    .step__photo {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 8 / 5;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      margin-top: var(--space-4);
+    }
   </style>
 </head>
 
@@ -938,14 +947,17 @@
           <li class="step">
             <h3>Вводное занятие</h3>
             <p>Бесплатный урок: запускаете первый код и&nbsp;понимаете, подходит&nbsp;ли вам такой формат.</p>
+            <img class="step__photo" src="assets/images/practice.jpg" width="800" height="500" alt="Ноутбук с открытым редактором кода" loading="lazy">
           </li>
           <li class="step">
             <h3>Практика с&nbsp;наставником</h3>
             <p>Каждую неделю: короткие видео, задачи, разбор ошибок и&nbsp;живые встречи в&nbsp;мини-группе.</p>
+            <img class="step__photo" src="assets/images/team.jpg" width="800" height="500" alt="Участники учебной группы обсуждают задание за ноутбуком" loading="lazy">
           </li>
           <li class="step">
             <h3>Проект и&nbsp;портфолио</h3>
             <p>Собираете итоговую работу, оформляете её на&nbsp;GitHub и&nbsp;получаете обратную связь.</p>
+            <img class="step__photo" src="assets/images/project.jpg" width="800" height="500" alt="Рабочее место разработчика с ноутбуком" loading="lazy">
           </li>
         </ol>
       </div>
